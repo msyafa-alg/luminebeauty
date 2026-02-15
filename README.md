@@ -14,7 +14,7 @@ Website ini dirancang dengan tampilan **clean, elegan, dan profesional** menyeru
 
 ## 🌐 Live Demo
 
-👉 https://lumine-beauty.vercel.app
+👉 https://luminebeauty-project.vercel.app
 
 ---
 
